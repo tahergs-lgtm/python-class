@@ -28,3 +28,8 @@ teacher ={
 print("\nTeacher:",teacher)
 print("Subject:", teacher["subject"])
 print("Experience:", teacher.get("experience","Not specified"))
+teacher["experience"] = 6
+teacher["room"] = "lab 2"
+#teacher.pop("experience")
+
+print("Updated Teacher:", teacher)
